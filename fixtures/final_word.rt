@@ -1,0 +1,11 @@
+final fn emit(x: u64) -> u64 {
+    x
+}
+
+fn work(x: u64) -> u64 {
+    x
+}
+
+safe fn guarded(x: u64) -> u64 {
+    x
+}

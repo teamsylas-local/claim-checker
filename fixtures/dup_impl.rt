@@ -1,0 +1,13 @@
+struct Widget {
+    x: u64,
+}
+
+fn emit(x: u64) -> u64 {
+    x + 1
+}
+
+impl Widget {
+    fn emit(self, y: u64) -> u64 {
+        self.x + y
+    }
+}

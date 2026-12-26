@@ -1,0 +1,9 @@
+unsafe fn unsafe_raw(p: *mut u64) -> u64 {
+    *p
+}
+
+async fn fetch(n: u64) -> u64 {
+    n
+}
+
+extern fn foreign_sub(a: u64, b: u64) -> u64;

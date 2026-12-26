@@ -1,0 +1,7 @@
+const fn doubled(n: u64) -> u64 {
+    n * 2
+}
+
+fn work(n: u64) -> u64 {
+    doubled(n)
+}

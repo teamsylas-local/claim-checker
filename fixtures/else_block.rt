@@ -1,0 +1,13 @@
+fn blocked(x: u64) -> u64 {
+    /* if x { 1 } else { 0 } */
+    if x == 0 {
+        0
+    }
+}
+
+fn deep(x: u64) -> u64 {
+    /* a /* b */ still a comment */
+    if x == 0 {
+        0
+    }
+}

@@ -1,0 +1,9 @@
+fn marks(x: u64) -> u64 {
+    let brace = '{';
+    let mark = '}';
+    if x == 0 {
+        1
+    } else {
+        2
+    }
+}

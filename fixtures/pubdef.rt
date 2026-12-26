@@ -1,0 +1,13 @@
+pub fn visible(x: u64) -> u64 {
+    x
+}
+
+pub(crate) fn crate_fn(x: u64) -> u64 {
+    x
+}
+
+pub struct Point {
+    x: u64,
+}
+
+pub const MAX: u64 = 9;

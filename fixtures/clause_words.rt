@@ -1,0 +1,29 @@
+fn bound(n: u64) -> u64 where n > 0 {
+    n
+}
+
+fn two_clauses(n: u64) -> u64
+    requires { n >= 0 }
+    ensures { n >= 0 }
+{
+    n
+}
+
+fn named_clause(n: u64) -> u64
+    ensures ok { n >= 0 }
+{
+    n
+}
+
+fn star_clause(n: u64) -> u64
+    ensures* { n >= 0 }
+    total_if { true }
+{
+    n
+}
+
+fn panic_clause(n: u64) -> u64
+    panics_only_if { false }
+{
+    n
+}

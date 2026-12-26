@@ -1,0 +1,12 @@
+fn quote() -> u64 {
+    let note = r#"a " { b"#;
+    if note == "" {
+        1
+    } else {
+        0
+    }
+}
+
+fn after() -> u64 {
+    1
+}

@@ -1,0 +1,3 @@
+unsafe trait Shape {
+    fn area(&self) -> u64;
+}

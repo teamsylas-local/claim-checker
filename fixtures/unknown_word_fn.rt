@@ -1,0 +1,10 @@
+struct Bag {
+    x: u64,
+}
+
+impl Bag {
+    zzz fn fill(&mut self, v: u64) -> u64 {
+        self.x = v;
+        self.x
+    }
+}

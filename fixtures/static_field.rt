@@ -1,0 +1,12 @@
+struct Config {
+    name: &'static str,
+    count: u64,
+}
+
+fn load(cfg: &Config) -> u64 {
+    if cfg.count == 0 {
+        1
+    } else {
+        cfg.count
+    }
+}

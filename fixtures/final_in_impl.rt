@@ -1,0 +1,13 @@
+struct Counter {
+    n: u64,
+}
+
+impl Counter {
+    final fn bump(&mut self) -> u64 {
+        self.n + 1
+    }
+}
+
+fn reset(c: &mut Counter) -> u64 {
+    c.n
+}

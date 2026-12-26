@@ -1,0 +1,25 @@
+fn real_else(x: u64) -> u64 {
+    if x == 0 {
+        0
+    } else {
+        1
+    }
+}
+
+fn string_else() -> u64 {
+    let note = "if x { 0 } else { 1 }";
+    0
+}
+
+fn comment_else() -> u64 {
+    // an else branch would be here
+    0
+}
+
+fn only_else_if(x: u64) -> u64 {
+    if x == 0 {
+        0
+    } else if x == 1 {
+        1
+    }
+}

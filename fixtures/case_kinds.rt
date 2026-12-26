@@ -1,0 +1,12 @@
+static LIMIT: u64 = 42;
+
+const NAME: &str = "widget";
+
+struct Report {
+    total: u64,
+}
+
+fn work(n: u64) -> u64 {
+    let note = "workbench";
+    n + LIMIT
+}

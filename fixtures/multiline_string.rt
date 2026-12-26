@@ -1,0 +1,12 @@
+fn lines() -> &'static str {
+    "first {
+    else } second"
+}
+
+fn after_multi(x: u64) -> u64 {
+    if x == 0 {
+        0
+    } else {
+        1
+    }
+}

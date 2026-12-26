@@ -1,0 +1,6 @@
+fn clamp(n: u64) -> u64
+    requires { n >= 0 }
+    ensures { result >= 0 }
+{
+    n
+}

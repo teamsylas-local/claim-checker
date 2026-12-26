@@ -1,0 +1,9 @@
+trait Shape {
+    final fn area(&self) -> u64 {
+        1
+    }
+}
+
+fn helper(x: u64) -> u64 {
+    x
+}

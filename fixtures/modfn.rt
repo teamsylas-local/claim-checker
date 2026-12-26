@@ -1,0 +1,9 @@
+mod inner {
+    fn hidden(x: u64) -> u64 {
+        x
+    }
+}
+
+fn outer(x: u64) -> u64 {
+    hidden(x)
+}

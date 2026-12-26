@@ -1,0 +1,7 @@
+fn classify(n: u64, limit: &[u64; 4]) -> u64 {
+    if n == 0 {
+        0
+    } else {
+        limit[0]
+    }
+}
